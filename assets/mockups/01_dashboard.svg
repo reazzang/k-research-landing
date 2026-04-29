@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <style>
+    .bg { fill: #f8fafc; }
+    .card { fill: white; stroke: #e2e8f0; stroke-width: 1; }
+    .header { fill: #1e3a8a; }
+    .text { font-family: -apple-system, sans-serif; }
+    .h1 { font-size: 18px; font-weight: 800; fill: white; }
+    .h2 { font-size: 16px; font-weight: 700; fill: #1e293b; }
+    .h3 { font-size: 14px; font-weight: 700; fill: #1e293b; }
+    .body { font-size: 13px; fill: #475569; }
+    .muted { font-size: 11px; fill: #64748b; }
+    .pill-green { fill: #dcfce7; stroke: #16a34a; }
+    .pill-yellow { fill: #fef3c7; stroke: #ea580c; }
+    .pill-red { fill: #fee2e2; stroke: #dc2626; }
+    .badge-text-g { font-size: 10px; font-weight: 700; fill: #15803d; }
+    .badge-text-y { font-size: 10px; font-weight: 700; fill: #c2410c; }
+    .badge-text-r { font-size: 10px; font-weight: 700; fill: #b91c1c; }
+    .accent { fill: #1d4ed8; }
+    .keyword { fill: #dbeafe; stroke: #1d4ed8; }
+    .keyword-text { font-size: 11px; fill: #1d4ed8; font-weight: 600; }
+  </style>
+
+  <rect width="1280" height="800" class="bg"/>
+
+  <!-- Top header bar -->
+  <rect width="1280" height="60" class="header"/>
+  <text x="32" y="38" class="text h1">K-Research</text>
+  <text x="170" y="38" class="text" font-size="13" fill="rgba(255,255,255,0.7)">중소사업자 맞춤 공공입찰 모니터링</text>
+  <rect x="1080" y="18" width="80" height="24" rx="12" fill="rgba(255,255,255,0.15)"/>
+  <text x="1120" y="34" class="text" font-size="11" fill="white" text-anchor="middle">알림 12</text>
+  <circle cx="1200" cy="30" r="14" fill="#f59e0b"/>
+  <text x="1200" y="34" class="text" font-size="11" font-weight="700" fill="white" text-anchor="middle">U</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="60" width="200" height="740" fill="white" stroke="#e2e8f0"/>
+  <text x="24" y="100" class="text muted" font-weight="700">메뉴</text>
+  <rect x="12" y="115" width="176" height="36" rx="6" fill="#dbeafe"/>
+  <text x="32" y="138" class="text" font-size="13" font-weight="700" fill="#1d4ed8">📊 대시보드</text>
+  <text x="32" y="178" class="text body">📌 입찰공고</text>
+  <text x="32" y="208" class="text body">📅 발주계획</text>
+  <text x="32" y="238" class="text body">📝 사전규격</text>
+  <text x="32" y="268" class="text body">⭐ 즐겨찾기</text>
+  <text x="32" y="298" class="text body">🔔 알림 설정</text>
+  <text x="32" y="328" class="text body">👤 내 자격</text>
+
+  <text x="24" y="380" class="text muted" font-weight="700">관심 키워드</text>
+  <rect x="20" y="395" width="60" height="22" rx="11" class="keyword"/>
+  <text x="50" y="410" class="text keyword-text" text-anchor="middle">3D</text>
+  <rect x="86" y="395" width="86" height="22" rx="11" class="keyword"/>
+  <text x="129" y="410" class="text keyword-text" text-anchor="middle">디지털콘텐츠</text>
+  <rect x="20" y="423" width="60" height="22" rx="11" class="keyword"/>
+  <text x="50" y="438" class="text keyword-text" text-anchor="middle">VR</text>
+  <rect x="86" y="423" width="50" height="22" rx="11" class="keyword"/>
+  <text x="111" y="438" class="text keyword-text" text-anchor="middle">BIM</text>
+  <rect x="20" y="451" width="80" height="22" rx="11" class="keyword"/>
+  <text x="60" y="466" class="text keyword-text" text-anchor="middle">실감콘텐츠</text>
+  <text x="106" y="466" class="text muted">+12</text>
+
+  <!-- Main content -->
+  <text x="232" y="100" class="text" font-size="22" font-weight="800" fill="#0f172a">오늘의 매칭 공고</text>
+  <text x="232" y="124" class="text muted">2026.04.30 · 7건의 신규 공고가 사용자 관심 분야와 매칭되었습니다</text>
+
+  <!-- Stat cards -->
+  <rect x="232" y="148" width="232" height="80" rx="8" class="card"/>
+  <text x="252" y="174" class="text muted">신규 입찰공고</text>
+  <text x="252" y="206" class="text" font-size="28" font-weight="800" fill="#1d4ed8">7</text>
+  <text x="290" y="206" class="text body">건 매칭</text>
+
+  <rect x="476" y="148" width="232" height="80" rx="8" class="card"/>
+  <text x="496" y="174" class="text muted">사전규격 (1~2주 후 공고 예상)</text>
+  <text x="496" y="206" class="text" font-size="28" font-weight="800" fill="#f59e0b">3</text>
+  <text x="534" y="206" class="text body">건 사전 신호</text>
+
+  <rect x="720" y="148" width="232" height="80" rx="8" class="card"/>
+  <text x="740" y="174" class="text muted">발주계획 (분기 예정)</text>
+  <text x="740" y="206" class="text" font-size="28" font-weight="800" fill="#16a34a">12</text>
+  <text x="778" y="206" class="text body">건 예정</text>
+
+  <rect x="964" y="148" width="232" height="80" rx="8" class="card"/>
+  <text x="984" y="174" class="text muted">참가 자격 적합</text>
+  <text x="984" y="206" class="text" font-size="28" font-weight="800" fill="#1e3a8a">5</text>
+  <text x="1022" y="206" class="text body">건 (자격 매칭)</text>
+
+  <!-- Filter bar -->
+  <text x="232" y="270" class="text h2">신규 입찰공고</text>
+  <text x="404" y="270" class="text muted">정렬: 매칭도 ▼</text>
+  <text x="490" y="270" class="text muted">필터: 자격 적합만</text>
+
+  <!-- Bid cards -->
+  <!-- Card 1 -->
+  <rect x="232" y="288" width="964" height="100" rx="8" class="card"/>
+  <rect x="232" y="288" width="4" height="100" fill="#16a34a"/>
+  <rect x="252" y="304" width="68" height="22" rx="11" class="pill-green" stroke-width="1.5"/>
+  <text x="286" y="319" class="text badge-text-g" text-anchor="middle">자격 적합</text>
+  <rect x="328" y="304" width="56" height="22" rx="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="356" y="319" class="text" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">3D · VR</text>
+  <text x="252" y="350" class="text h3">국립중앙박물관 소장 유물 3D 디지털 아카이빙 용역</text>
+  <text x="252" y="372" class="text muted">국립중앙박물관 · 추정가 280,000,000원 · 마감 2026.05.20</text>
+
+  <!-- Card 2 -->
+  <rect x="232" y="404" width="964" height="100" rx="8" class="card"/>
+  <rect x="232" y="404" width="4" height="100" fill="#16a34a"/>
+  <rect x="252" y="420" width="68" height="22" rx="11" class="pill-green" stroke-width="1.5"/>
+  <text x="286" y="435" class="text badge-text-g" text-anchor="middle">자격 적합</text>
+  <rect x="328" y="420" width="86" height="22" rx="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="371" y="435" class="text" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">디지털콘텐츠</text>
+  <text x="252" y="466" class="text h3">국가유산청 궁능 실감 콘텐츠 제작 용역 (VR/AR)</text>
+  <text x="252" y="488" class="text muted">국가유산청 · 추정가 540,000,000원 · 마감 2026.06.03</text>
+
+  <!-- Card 3 -->
+  <rect x="232" y="520" width="964" height="100" rx="8" class="card"/>
+  <rect x="232" y="520" width="4" height="100" fill="#ea580c"/>
+  <rect x="252" y="536" width="80" height="22" rx="11" class="pill-yellow" stroke-width="1.5"/>
+  <text x="292" y="551" class="text badge-text-y" text-anchor="middle">자격 일부 부족</text>
+  <rect x="340" y="536" width="50" height="22" rx="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="365" y="551" class="text" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">BIM</text>
+  <text x="252" y="582" class="text h3">○○시 도시계획 BIM 모델링 용역 (지역제한)</text>
+  <text x="252" y="604" class="text muted">○○광역시 · 추정가 180,000,000원 · 지역제한 미충족 (보유: 서울)</text>
+
+  <!-- Card 4 -->
+  <rect x="232" y="636" width="964" height="100" rx="8" class="card"/>
+  <rect x="232" y="636" width="4" height="100" fill="#16a34a"/>
+  <rect x="252" y="652" width="68" height="22" rx="11" class="pill-green" stroke-width="1.5"/>
+  <text x="286" y="667" class="text badge-text-g" text-anchor="middle">자격 적합</text>
+  <rect x="328" y="652" width="80" height="22" rx="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="368" y="667" class="text" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">디지털복원</text>
+  <text x="252" y="698" class="text h3">○○대학교 디지털 트윈 캠퍼스 구축 용역</text>
+  <text x="252" y="720" class="text muted">○○대학교 · 추정가 95,000,000원 · 마감 2026.05.27</text>
+</svg>

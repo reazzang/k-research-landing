@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <style>
+    .bg { fill: #f8fafc; }
+    .card { fill: white; stroke: #e2e8f0; stroke-width: 1; }
+    .header { fill: #1e3a8a; }
+    .text { font-family: -apple-system, sans-serif; }
+    .h1 { font-size: 18px; font-weight: 800; fill: white; }
+    .h2 { font-size: 16px; font-weight: 700; fill: #1e293b; }
+    .body { font-size: 13px; fill: #475569; }
+    .muted { font-size: 11px; fill: #64748b; }
+    .label { font-size: 12px; font-weight: 700; fill: #475569; }
+    .input { fill: white; stroke: #cbd5e1; stroke-width: 1; }
+    .input-text { font-size: 13px; fill: #0f172a; }
+    .placeholder { font-size: 13px; fill: #94a3b8; }
+    .chip-fill { fill: #1d4ed8; }
+    .chip-text { font-size: 11px; fill: white; font-weight: 600; }
+    .chip-empty { fill: white; stroke: #cbd5e1; }
+    .chip-empty-text { font-size: 11px; fill: #475569; font-weight: 600; }
+  </style>
+
+  <rect width="1280" height="800" class="bg"/>
+
+  <!-- Top bar -->
+  <rect width="1280" height="60" class="header"/>
+  <text x="32" y="38" class="text h1">K-Research</text>
+  <text x="170" y="38" class="text" font-size="13" fill="rgba(255,255,255,0.7)">내 자격 등록</text>
+
+  <!-- Title -->
+  <text x="32" y="100" class="text" font-size="22" font-weight="800" fill="#0f172a">내 자격 등록</text>
+  <text x="32" y="124" class="text muted">자격 정보를 등록하면 신규 공고와 자동 매칭됩니다</text>
+
+  <!-- Section: 사업자 정보 -->
+  <rect x="32" y="148" width="600" height="280" rx="8" class="card"/>
+  <text x="56" y="180" class="text h2">사업자 정보</text>
+  <line x1="56" y1="196" x2="608" y2="196" stroke="#e2e8f0"/>
+
+  <text x="56" y="224" class="text label">사업자등록번호</text>
+  <rect x="56" y="234" width="552" height="38" rx="6" class="input"/>
+  <text x="72" y="258" class="text input-text">000-00-00000</text>
+
+  <text x="56" y="296" class="text label">상호 (법인명)</text>
+  <rect x="56" y="306" width="552" height="38" rx="6" class="input"/>
+  <text x="72" y="330" class="text input-text">○○스튜디오</text>
+
+  <text x="56" y="368" class="text label">대표자명</text>
+  <rect x="56" y="378" width="260" height="38" rx="6" class="input"/>
+  <text x="72" y="402" class="text input-text">홍길동</text>
+
+  <text x="332" y="368" class="text label">소재지</text>
+  <rect x="332" y="378" width="276" height="38" rx="6" class="input"/>
+  <text x="348" y="402" class="text input-text">서울특별시 강남구</text>
+
+  <!-- Section: 보유 면허·업종 -->
+  <rect x="648" y="148" width="600" height="280" rx="8" class="card"/>
+  <text x="672" y="180" class="text h2">보유 면허 · 업종</text>
+  <line x1="672" y1="196" x2="1224" y2="196" stroke="#e2e8f0"/>
+
+  <text x="672" y="224" class="text label">선택된 면허·업종 (3건)</text>
+
+  <rect x="672" y="240" width="180" height="32" rx="16" class="chip-fill"/>
+  <text x="762" y="260" class="text chip-text" text-anchor="middle">소프트웨어사업 ✕</text>
+
+  <rect x="862" y="240" width="200" height="32" rx="16" class="chip-fill"/>
+  <text x="962" y="260" class="text chip-text" text-anchor="middle">정보통신공사업 ✕</text>
+
+  <rect x="672" y="282" width="160" height="32" rx="16" class="chip-fill"/>
+  <text x="752" y="302" class="text chip-text" text-anchor="middle">콘텐츠제작업 ✕</text>
+
+  <text x="672" y="354" class="text label">추천 면허 (자주 매칭됨)</text>
+  <rect x="672" y="370" width="160" height="32" rx="16" class="chip-empty"/>
+  <text x="752" y="390" class="text chip-empty-text" text-anchor="middle">+ 영상제작업</text>
+
+  <rect x="842" y="370" width="140" height="32" rx="16" class="chip-empty"/>
+  <text x="912" y="390" class="text chip-empty-text" text-anchor="middle">+ 측량업</text>
+
+  <rect x="992" y="370" width="170" height="32" rx="16" class="chip-empty"/>
+  <text x="1077" y="390" class="text chip-empty-text" text-anchor="middle">+ 전기공사업</text>
+
+  <!-- Section: 활동 가능 지역 -->
+  <rect x="32" y="448" width="600" height="180" rx="8" class="card"/>
+  <text x="56" y="480" class="text h2">활동 가능 지역</text>
+  <line x1="56" y1="496" x2="608" y2="496" stroke="#e2e8f0"/>
+
+  <rect x="56" y="516" width="100" height="32" rx="16" class="chip-fill"/>
+  <text x="106" y="536" class="text chip-text" text-anchor="middle">서울 ✕</text>
+  <rect x="166" y="516" width="100" height="32" rx="16" class="chip-fill"/>
+  <text x="216" y="536" class="text chip-text" text-anchor="middle">경기 ✕</text>
+  <rect x="276" y="516" width="100" height="32" rx="16" class="chip-fill"/>
+  <text x="326" y="536" class="text chip-text" text-anchor="middle">인천 ✕</text>
+
+  <text x="56" y="580" class="text body">또는 <tspan font-weight="700" fill="#1d4ed8">전국</tspan> 선택 가능</text>
+  <rect x="56" y="592" width="100" height="32" rx="16" class="chip-empty"/>
+  <text x="106" y="612" class="text chip-empty-text" text-anchor="middle">+ 전국</text>
+
+  <!-- Section: 실적 -->
+  <rect x="648" y="448" width="600" height="180" rx="8" class="card"/>
+  <text x="672" y="480" class="text h2">최근 3년 실적</text>
+  <line x1="672" y1="496" x2="1224" y2="496" stroke="#e2e8f0"/>
+
+  <text x="672" y="524" class="text label">등록된 실적 (4건)</text>
+  <text x="672" y="554" class="text body">📋 ○○박물관 3D 디지털 콘텐츠 (2024) · ₩180M</text>
+  <text x="672" y="576" class="text body">📋 ○○시 가상현실 체험관 구축 (2024) · ₩220M</text>
+  <text x="672" y="598" class="text body">📋 ○○대학교 캠퍼스 BIM 모델링 (2023) · ₩95M</text>
+  <text x="672" y="620" class="text muted">+ 실적 추가</text>
+
+  <!-- Section: 관심 키워드 -->
+  <rect x="32" y="648" width="1216" height="120" rx="8" class="card"/>
+  <text x="56" y="680" class="text h2">관심 키워드 (입찰공고 매칭용)</text>
+  <line x1="56" y1="696" x2="1224" y2="696" stroke="#e2e8f0"/>
+
+  <rect x="56" y="716" width="60" height="28" rx="14" class="chip-fill"/>
+  <text x="86" y="734" class="text chip-text" text-anchor="middle">3D ✕</text>
+  <rect x="126" y="716" width="100" height="28" rx="14" class="chip-fill"/>
+  <text x="176" y="734" class="text chip-text" text-anchor="middle">디지털콘텐츠 ✕</text>
+  <rect x="236" y="716" width="60" height="28" rx="14" class="chip-fill"/>
+  <text x="266" y="734" class="text chip-text" text-anchor="middle">VR ✕</text>
+  <rect x="306" y="716" width="60" height="28" rx="14" class="chip-fill"/>
+  <text x="336" y="734" class="text chip-text" text-anchor="middle">AR ✕</text>
+  <rect x="376" y="716" width="60" height="28" rx="14" class="chip-fill"/>
+  <text x="406" y="734" class="text chip-text" text-anchor="middle">BIM ✕</text>
+  <rect x="446" y="716" width="80" height="28" rx="14" class="chip-fill"/>
+  <text x="486" y="734" class="text chip-text" text-anchor="middle">실감콘텐츠 ✕</text>
+  <rect x="536" y="716" width="80" height="28" rx="14" class="chip-fill"/>
+  <text x="576" y="734" class="text chip-text" text-anchor="middle">디지털복원 ✕</text>
+  <rect x="626" y="716" width="60" height="28" rx="14" class="chip-fill"/>
+  <text x="656" y="734" class="text chip-text" text-anchor="middle">스캔 ✕</text>
+  <rect x="696" y="716" width="100" height="28" rx="14" class="chip-empty"/>
+  <text x="746" y="734" class="text chip-empty-text" text-anchor="middle">+ 키워드 추가</text>
+</svg>

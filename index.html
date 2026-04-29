@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K-Research — 중소사업자 맞춤 공공입찰 모니터링 서비스</title>
+<meta name="description" content="공공조달 입찰 정보를 사전 단계(발주계획·사전규격)부터 입찰공고·낙찰·계약까지 통합 모니터링하는 중소·1인 사업자용 정보 서비스">
+<style>
+  :root {
+    --primary: #1d4ed8;
+    --primary-dark: #1e3a8a;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --accent: #f59e0b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 80px 0 64px;
+    text-align: center;
+  }
+  .logo {
+    font-size: 14px;
+    letter-spacing: 4px;
+    opacity: 0.85;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    line-height: 1.3;
+  }
+  .tagline {
+    font-size: 18px;
+    opacity: 0.9;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .badges {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+  }
+
+  /* Sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: var(--primary-dark);
+  }
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 24px;
+    background: var(--primary);
+    margin-right: 12px;
+    vertical-align: middle;
+    border-radius: 2px;
+  }
+  h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+  p { color: var(--muted); margin-bottom: 16px; }
+
+  /* Features grid */
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .feature {
+    padding: 28px;
+    background: var(--bg);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .feature-num {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+
+  /* Data flow */
+  .flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 24px 0;
+  }
+  .flow-step {
+    flex: 1;
+    min-width: 130px;
+    padding: 16px 12px;
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .flow-step.highlight {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+  }
+  .flow-arrow { color: var(--muted); font-weight: 700; }
+
+  /* API list */
+  .api-list { list-style: none; }
+  .api-list li {
+    padding: 14px 16px;
+    background: var(--bg);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--primary);
+    font-size: 15px;
+  }
+  .api-list li strong { color: var(--primary-dark); }
+
+  /* Principles */
+  .principles {
+    background: var(--bg);
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .principles ul { list-style: none; padding: 0; }
+  .principles li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    color: var(--text);
+  }
+  .principles li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 700;
+  }
+
+  /* Target */
+  .targets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .target-pill {
+    padding: 10px 18px;
+    background: white;
+    border: 2px solid var(--primary);
+    border-radius: 24px;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--text);
+    color: rgba(255,255,255,0.7);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 13px;
+  }
+  footer a { color: white; text-decoration: none; }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    h1 { font-size: 28px; }
+    h2 { font-size: 24px; }
+    section { padding: 48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">K · R E S E A R C H</div>
+    <h1>중소사업자 맞춤 공공입찰 모니터링 서비스</h1>
+    <p class="tagline">
+      발주계획부터 사전규격, 입찰공고, 낙찰, 계약까지 — 모든 단계의 입찰 정보를 통합 모니터링합니다.
+    </p>
+    <div class="badges">
+      <span class="badge">조달청 OpenAPI 연동</span>
+      <span class="badge">키워드 알림</span>
+      <span class="badge">자격 자동 매칭</span>
+      <span class="badge">2026.10 베타 오픈 예정</span>
+    </div>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="container">
+    <h2>해결하는 문제</h2>
+    <p>
+      기존 입찰 알리미 서비스는 대부분 <strong>입찰공고 단계</strong>만 다루고, 1~3개월 전부터 시그널이 잡히는
+      <strong>발주계획·사전규격</strong> 단계 정보는 잘 활용되지 않습니다. 또한 RFP·과업지시서의 핵심 요구사항을
+      빠르게 파악하기 어려워 1인 사업자가 검토에 많은 시간을 쓰는 비효율이 있습니다.
+    </p>
+    <p>
+      K-Research는 <strong>공공데이터포털</strong>의 조달청 OpenAPI를 종합 활용하여 이 공백을 메웁니다.
+    </p>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="container">
+    <h2>전 단계 통합 모니터링</h2>
+    <div class="flow">
+      <div class="flow-step highlight">발주계획<br><small>분기 단위</small></div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-step highlight">사전규격<br><small>1~2주 전</small></div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-step">입찰공고</div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-step">개찰·낙찰</div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-step">계약·이행</div>
+    </div>
+    <p>
+      파란색으로 강조된 <strong>발주계획·사전규격</strong> 단계가 차별화 포인트입니다. 경쟁 서비스가 다루지 않는
+      구간에서 사용자가 충분한 준비 기간을 확보할 수 있습니다.
+    </p>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <h2>제공 기능</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-num">1</div>
+        <h3>사전 단계 알림</h3>
+        <p>분기별 발주계획, 사전규격 등록 시 사용자 관심 분야 자동 매칭하여 1~3개월 전 사전 알림 제공.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">2</div>
+        <h3>키워드 기반 알림</h3>
+        <p>사용자가 정의한 키워드(3D, 디지털 콘텐츠, BIM 등)로 신규 입찰공고를 즉시 매칭·알림.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">3</div>
+        <h3>자격 자동 매칭</h3>
+        <p>보유 면허·지역·업종을 등록하면 신규 공고의 참가 자격(면허제한·지역제한·업종제한)과 자동 매칭하여 참여 가능 여부 표시.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">4</div>
+        <h3>유사 과거사업 분석</h3>
+        <p>신규 공고와 비슷한 과거 사업의 낙찰률·낙찰업체·재공고 여부 등 시장 정보 자동 제시.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">5</div>
+        <h3>사업 통합 추적</h3>
+        <p>즐겨찾기한 공고에 대해 발주~계약 전 과정을 단일 화면으로 통합 표시.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <div class="container">
+    <h2>활용 데이터</h2>
+    <p>공공데이터포털을 통해 활용신청 승인 받은 조달청 OpenAPI 7종:</p>
+    <ul class="api-list">
+      <li><strong>나라장터 입찰공고정보서비스</strong> — 신규 공고 모니터링</li>
+      <li><strong>나라장터 낙찰정보서비스</strong> — 낙찰 결과·시장 분석</li>
+      <li><strong>나라장터 계약정보서비스</strong> — 계약 체결·변경 이력</li>
+      <li><strong>나라장터 발주계획현황서비스</strong> — 분기별 발주 예정</li>
+      <li><strong>나라장터 사전규격정보서비스</strong> — 공고 전 사전 신호</li>
+      <li><strong>나라장터 업종 및 근거법규서비스</strong> — 자격 매칭 보조</li>
+      <li><strong>나라장터 계약과정통합공개서비스</strong> — 사업 전 단계 통합 조회</li>
+    </ul>
+    <p style="margin-top: 16px;">
+      매일 신규 공고 전체를 풀스캔하여 사용자별 관심 분야와 매칭하는 구조이며, 운영계정 트래픽이 필요합니다.
+    </p>
+  </div>
+</section>
+
+<section id="principles">
+  <div class="container">
+    <h2>데이터 활용 원칙</h2>
+    <div class="principles">
+      <ul>
+        <li>분석·서비스 제공 목적으로만 사용</li>
+        <li>원자료 자체의 재배포·판매 없음</li>
+        <li>산출물(분석 결과·요약·통계)에 출처 명시</li>
+        <li>공공데이터법 제3조(영리적 이용 보장) 및 제17조(제공) 근거</li>
+        <li>특정 업체·기관의 명예를 훼손할 수 있는 표현 사용 금지</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="target">
+  <div class="container">
+    <h2>대상 사용자</h2>
+    <div class="targets">
+      <span class="target-pill">중소사업자</span>
+      <span class="target-pill">1인 사업자</span>
+      <span class="target-pill">프리랜서 전문가</span>
+      <span class="target-pill">협동조합</span>
+      <span class="target-pill">컨소시엄 검토자</span>
+      <span class="target-pill">스타트업</span>
+    </div>
+    <p style="margin-top: 24px;">
+      대형 발주에서 수백억 규모의 경쟁 솔루션과 차별화된, <strong>소규모 주체에 최적화</strong>된 서비스를 지향합니다.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>K-Research</strong></p>
+    <p>공공조달 입찰 정보 통합 모니터링 서비스 (개발 중)</p>
+    <p style="margin-top: 12px;">베타 오픈 예정 · 2026.10</p>
+    <p style="margin-top: 8px; font-size: 12px;">
+      본 서비스는 공공데이터포털(data.go.kr)의 OpenAPI를 활용합니다.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

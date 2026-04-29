@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="120" fill="white"/>
+  <!-- K mark -->
+  <g transform="translate(20, 25)">
+    <rect x="0" y="0" width="60" height="60" fill="url(#grad1)" rx="10"/>
+    <text x="30" y="44" font-family="-apple-system, sans-serif" font-size="38" font-weight="800" fill="white" text-anchor="middle">K</text>
+  </g>
+  <!-- Wordmark -->
+  <text x="100" y="58" font-family="-apple-system, 'Pretendard', sans-serif" font-size="28" font-weight="800" fill="#1e3a8a">K-Research</text>
+  <text x="100" y="80" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748b" letter-spacing="1.2">PUBLIC BID INTELLIGENCE</text>
+  <!-- Underline accent -->
+  <rect x="100" y="86" width="60" height="3" fill="#f59e0b"/>
+</svg>

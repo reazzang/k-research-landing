@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <style>
+    .bg { fill: #f8fafc; }
+    .card { fill: white; stroke: #e2e8f0; stroke-width: 1; }
+    .header { fill: #1e3a8a; }
+    .text { font-family: -apple-system, sans-serif; }
+    .h1 { font-size: 18px; font-weight: 800; fill: white; }
+    .h2 { font-size: 16px; font-weight: 700; fill: #1e293b; }
+    .body { font-size: 13px; fill: #475569; }
+    .muted { font-size: 11px; fill: #64748b; }
+    .label { font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .desc { font-size: 12px; fill: #64748b; }
+    .toggle-on { fill: #1d4ed8; }
+    .toggle-off { fill: #cbd5e1; }
+    .pill { fill: #dbeafe; }
+    .pill-text { font-size: 11px; fill: #1d4ed8; font-weight: 700; }
+  </style>
+
+  <rect width="1280" height="800" class="bg"/>
+
+  <!-- Top bar -->
+  <rect width="1280" height="60" class="header"/>
+  <text x="32" y="38" class="text h1">K-Research</text>
+  <text x="170" y="38" class="text" font-size="13" fill="rgba(255,255,255,0.7)">알림 설정</text>
+
+  <!-- Title -->
+  <text x="32" y="100" class="text" font-size="22" font-weight="800" fill="#0f172a">알림 설정</text>
+  <text x="32" y="124" class="text muted">언제, 어떤 채널로, 어떤 강도로 알림을 받을지 설정합니다</text>
+
+  <!-- Channels -->
+  <rect x="32" y="148" width="600" height="280" rx="8" class="card"/>
+  <text x="56" y="180" class="text h2">알림 채널</text>
+  <line x1="56" y1="196" x2="608" y2="196" stroke="#e2e8f0"/>
+
+  <text x="56" y="228" class="text label">📧 이메일</text>
+  <text x="56" y="250" class="text desc">user@example.com · 즉시 발송</text>
+  <rect x="540" y="220" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="572" cy="234" r="10" fill="white"/>
+
+  <text x="56" y="296" class="text label">🔔 웹 푸시</text>
+  <text x="56" y="318" class="text desc">브라우저 알림 (등록된 기기 2)</text>
+  <rect x="540" y="288" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="572" cy="302" r="10" fill="white"/>
+
+  <text x="56" y="364" class="text label">📱 모바일 푸시</text>
+  <text x="56" y="386" class="text desc">앱 출시 후 활성 (예정)</text>
+  <rect x="540" y="356" width="48" height="28" rx="14" class="toggle-off"/>
+  <circle cx="556" cy="370" r="10" fill="white"/>
+
+  <!-- Trigger conditions -->
+  <rect x="648" y="148" width="600" height="280" rx="8" class="card"/>
+  <text x="672" y="180" class="text h2">알림 조건</text>
+  <line x1="672" y1="196" x2="1224" y2="196" stroke="#e2e8f0"/>
+
+  <text x="672" y="228" class="text label">신규 입찰공고 매칭 시</text>
+  <text x="672" y="250" class="text desc">관심 키워드 + 자격 매칭 결과 알림</text>
+  <rect x="1156" y="220" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="1188" cy="234" r="10" fill="white"/>
+
+  <text x="672" y="296" class="text label">사전규격 등록 시 (1~2주 전 사전신호)</text>
+  <text x="672" y="318" class="text desc">키워드 매칭된 사전규격 즉시 알림</text>
+  <rect x="1156" y="288" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="1188" cy="302" r="10" fill="white"/>
+
+  <text x="672" y="364" class="text label">발주계획 업데이트 시 (분기 단위)</text>
+  <text x="672" y="386" class="text desc">분기별 발주 예정 사업 매칭 알림</text>
+  <rect x="1156" y="356" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="1188" cy="370" r="10" fill="white"/>
+
+  <!-- Match threshold -->
+  <rect x="32" y="448" width="1216" height="180" rx="8" class="card"/>
+  <text x="56" y="480" class="text h2">매칭 임계값 조정</text>
+  <line x1="56" y1="496" x2="1224" y2="496" stroke="#e2e8f0"/>
+
+  <text x="56" y="528" class="text label">자격 매칭 강도</text>
+  <text x="56" y="550" class="text desc">자격이 어느 수준까지 부족해도 알림 받을지</text>
+
+  <!-- Slider -->
+  <rect x="56" y="568" width="1168" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="56" y="568" width="700" height="6" rx="3" fill="#1d4ed8"/>
+  <circle cx="756" cy="571" r="14" fill="white" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="56" y="600" class="text desc">완전 적합만</text>
+  <text x="350" y="600" class="text desc">대부분 적합</text>
+  <rect x="700" y="588" width="120" height="20" rx="10" class="pill"/>
+  <text x="760" y="603" class="text pill-text" text-anchor="middle">현재: 자격 60% 이상</text>
+  <text x="1180" y="600" class="text desc" text-anchor="end">완전 부적합도 표시</text>
+
+  <!-- Quiet hours -->
+  <rect x="32" y="648" width="600" height="120" rx="8" class="card"/>
+  <text x="56" y="680" class="text h2">방해 금지 시간</text>
+  <line x1="56" y1="696" x2="608" y2="696" stroke="#e2e8f0"/>
+  <text x="56" y="724" class="text body">매일 22:00 ~ 익일 08:00 사이 알림 보류</text>
+  <rect x="540" y="710" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="572" cy="724" r="10" fill="white"/>
+
+  <!-- Daily summary -->
+  <rect x="648" y="648" width="600" height="120" rx="8" class="card"/>
+  <text x="672" y="680" class="text h2">매일 요약 발송</text>
+  <line x1="672" y1="696" x2="1224" y2="696" stroke="#e2e8f0"/>
+  <text x="672" y="724" class="text body">매일 오전 9시 · 어제~오늘 신규 매칭 요약 메일</text>
+  <rect x="1156" y="710" width="48" height="28" rx="14" class="toggle-on"/>
+  <circle cx="1188" cy="724" r="10" fill="white"/>
+</svg>

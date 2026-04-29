@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <style>
+    .bg { fill: #f8fafc; }
+    .card { fill: white; stroke: #e2e8f0; stroke-width: 1; }
+    .header { fill: #1e3a8a; }
+    .text { font-family: -apple-system, sans-serif; }
+    .h1 { font-size: 18px; font-weight: 800; fill: white; }
+    .h2 { font-size: 16px; font-weight: 700; fill: #1e293b; }
+    .h3 { font-size: 14px; font-weight: 700; fill: #1e293b; }
+    .body { font-size: 13px; fill: #475569; }
+    .muted { font-size: 11px; fill: #64748b; }
+    .label { font-size: 11px; font-weight: 700; fill: #64748b; letter-spacing: 0.5; }
+    .value { font-size: 14px; font-weight: 600; fill: #0f172a; }
+    .accent { fill: #1d4ed8; }
+  </style>
+
+  <rect width="1280" height="800" class="bg"/>
+
+  <!-- Top bar -->
+  <rect width="1280" height="60" class="header"/>
+  <text x="32" y="38" class="text h1">K-Research</text>
+  <text x="170" y="38" class="text" font-size="13" fill="rgba(255,255,255,0.7)">공고 상세</text>
+
+  <!-- Breadcrumb -->
+  <text x="32" y="92" class="text muted">대시보드 · 입찰공고 · <tspan fill="#0f172a" font-weight="600">상세보기</tspan></text>
+
+  <!-- Title block -->
+  <rect x="32" y="108" width="1216" height="120" rx="8" class="card"/>
+  <rect x="32" y="108" width="6" height="120" fill="#1d4ed8"/>
+  <text x="56" y="140" class="text" font-size="11" font-weight="700" fill="#1d4ed8">국립중앙박물관 · 용역</text>
+  <text x="56" y="172" class="text" font-size="22" font-weight="800" fill="#0f172a">국립중앙박물관 소장 유물 3D 디지털 아카이빙 용역</text>
+  <text x="56" y="200" class="text body">공고번호 R26BK00123456 · 1차 · 일반경쟁 · 협상에 의한 계약</text>
+  <rect x="1090" y="138" width="140" height="36" rx="6" fill="#1d4ed8"/>
+  <text x="1160" y="161" class="text" font-size="13" font-weight="700" fill="white" text-anchor="middle">⭐ 즐겨찾기</text>
+
+  <!-- Left col: 자격 매칭 -->
+  <rect x="32" y="252" width="600" height="240" rx="8" class="card"/>
+  <text x="56" y="284" class="text h2">참가 자격 자동 매칭</text>
+  <line x1="56" y1="300" x2="608" y2="300" stroke="#e2e8f0"/>
+
+  <text x="56" y="328" class="text label">면허·업종</text>
+  <text x="56" y="352" class="text value">정보통신공사업, 소프트웨어사업</text>
+  <circle cx="588" cy="344" r="12" fill="#dcfce7"/>
+  <text x="588" y="349" class="text" font-size="14" font-weight="800" fill="#15803d" text-anchor="middle">✓</text>
+
+  <text x="56" y="384" class="text label">참가 가능 지역</text>
+  <text x="56" y="408" class="text value">전국 (제한 없음)</text>
+  <circle cx="588" cy="400" r="12" fill="#dcfce7"/>
+  <text x="588" y="405" class="text" font-size="14" font-weight="800" fill="#15803d" text-anchor="middle">✓</text>
+
+  <text x="56" y="440" class="text label">실적 요건</text>
+  <text x="56" y="464" class="text value">최근 3년 내 2건 이상 (보유 4건)</text>
+  <circle cx="588" cy="456" r="12" fill="#dcfce7"/>
+  <text x="588" y="461" class="text" font-size="14" font-weight="800" fill="#15803d" text-anchor="middle">✓</text>
+
+  <!-- Right col: 일정/금액 -->
+  <rect x="648" y="252" width="600" height="240" rx="8" class="card"/>
+  <text x="672" y="284" class="text h2">일정 및 금액</text>
+  <line x1="672" y1="300" x2="1224" y2="300" stroke="#e2e8f0"/>
+
+  <text x="672" y="328" class="text label">추정가격</text>
+  <text x="672" y="352" class="text" font-size="20" font-weight="800" fill="#1d4ed8">₩ 280,000,000</text>
+
+  <text x="672" y="388" class="text label">설명회</text>
+  <text x="672" y="408" class="text value">2026.05.10 (월) 14:00 · 박물관 회의실</text>
+
+  <text x="672" y="440" class="text label">입찰 마감</text>
+  <text x="672" y="464" class="text value">2026.05.20 (수) 18:00 · 전자입찰</text>
+  <rect x="1100" y="446" width="124" height="28" rx="14" fill="#fef3c7"/>
+  <text x="1162" y="465" class="text" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">D-20</text>
+
+  <!-- 유사 사업 -->
+  <rect x="32" y="516" width="788" height="252" rx="8" class="card"/>
+  <text x="56" y="548" class="text h2">유사 과거사업 분석 (3건)</text>
+  <line x1="56" y1="564" x2="796" y2="564" stroke="#e2e8f0"/>
+
+  <text x="56" y="592" class="text body" font-weight="700">유사도 92%</text>
+  <text x="56" y="612" class="text value">국립경주박물관 소장유물 3D 스캐닝 (2024)</text>
+  <text x="56" y="632" class="text muted">참가 4사 · 낙찰 ㈜○○디지털 · 낙찰률 87.3%</text>
+
+  <text x="56" y="664" class="text body" font-weight="700">유사도 84%</text>
+  <text x="56" y="684" class="text value">국립민속박물관 디지털 아카이빙 (2023)</text>
+  <text x="56" y="704" class="text muted">참가 3사 · 낙찰 ○○컬쳐랩 · 낙찰률 91.2%</text>
+
+  <text x="56" y="736" class="text body" font-weight="700">유사도 78%</text>
+  <text x="56" y="752" class="text muted">국립고궁박물관 유물 정밀 실측 (2023) · 낙찰률 89.5%</text>
+
+  <!-- 첨부파일 -->
+  <rect x="836" y="516" width="412" height="252" rx="8" class="card"/>
+  <text x="860" y="548" class="text h2">첨부 RFP · 과업지시서</text>
+  <line x1="860" y1="564" x2="1224" y2="564" stroke="#e2e8f0"/>
+
+  <rect x="860" y="584" width="364" height="48" rx="6" fill="#f8fafc"/>
+  <text x="876" y="604" class="text body">📄 과업지시서.pdf</text>
+  <text x="876" y="622" class="text muted">2.3 MB · AI 요약 보기</text>
+
+  <rect x="860" y="644" width="364" height="48" rx="6" fill="#f8fafc"/>
+  <text x="876" y="664" class="text body">📄 평가기준표.hwp</text>
+  <text x="876" y="682" class="text muted">512 KB</text>
+
+  <rect x="860" y="704" width="364" height="48" rx="6" fill="#f8fafc"/>
+  <text x="876" y="724" class="text body">📎 입찰참여확인서.docx</text>
+  <text x="876" y="742" class="text muted">128 KB</text>
+</svg>
